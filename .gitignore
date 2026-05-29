@@ -1,9 +1,6 @@
 .env
 # Datasets y archivos pesados
 data/
-*.zip
-*.pt
-*.mp4
 *.avi
 *.mov
 
