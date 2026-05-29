@@ -1,0 +1,19 @@
+.env
+# Datasets y archivos pesados
+data/
+*.zip
+*.pt
+*.mp4
+*.avi
+*.mov
+
+# Outputs generados
+vlm/outputs/
+runs/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

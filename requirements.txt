@@ -1,0 +1,50 @@
+# ============================================================================
+# Futsal AI - requirements.txt
+# ============================================================================
+# Instalar con:
+#   pip install -r requirements.txt
+#
+# IMPORTANTE: PyTorch NO se instala desde aquí porque depende de tu CUDA.
+# Sigue la guía SETUP_WINDOWS.md para instalar torch primero.
+# ============================================================================
+
+# Modelos
+ultralytics>=8.2.0
+
+# Visión y procesado de imagen
+opencv-python-headless>=4.9.0
+Pillow>=10.0.0
+
+# ML clásico
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Datos
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualización
+matplotlib>=3.7.0
+
+# Tracking (lap es la dependencia de ByteTrack para Hungarian assignment)
+lap>=0.4.0
+
+# Utilidades
+tqdm>=4.66.0
+PyYAML>=6.0
+
+# Notebooks
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Vídeo (para los pipelines que escriben mp4)
+imageio-ffmpeg
+
+# ============================================================================
+# VLM — BLIP-2 (notebook 04)
+# ============================================================================
+transformers>=4.40.0
+accelerate>=0.30.0
+sentencepiece>=0.2.0
+
+streamlit>=1.30.0
